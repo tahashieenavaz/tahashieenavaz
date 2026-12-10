@@ -31,6 +31,13 @@ A collection of implementations, modular components, and tools for deep learning
 | [**thriftynet**](https://github.com/tahashieenavaz/thriftynet) | Implementation of Thrifty Networks | `pip install thriftynet` |
 | [**mirtillo**](https://github.com/tahashieenavaz/mirtillo) | PyTorch smart wrapper for HuggingFace datasets. | `pip install mirtillo` |
 | [**zepa**](https://github.com/tahashieenavaz/zepa) | Easy torchvision transform pipeline builder. | `pip install zepa` |
+| [**minrnn**](https://github.com/tahashieenavaz/minrnn) | Highly parallelized MinLSTM and MinGRU layers implementations. | `pip install minrnn` |
+| [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor Critic (SAC) PyTorch implementation. | `pip install softac` |
+| [**segformer**](https://github.com/tahashieenavaz/segformer) | SegFormer PyTorch implementation. | `pip install segformer` |
+| [**maxvit**](https://github.com/tahashieenavaz/maxvit) | Multi-Axis Vision Transformer PyTorch implementation. | `pip install maxvit` |
+| [**siren**](https://github.com/tahashieenavaz/sinusoidal-representation-networks) | SIREN implicit neural representation implementations. | `pip install sinusoidal-representation-networks` |
+
+
 
 ## Writing
 
