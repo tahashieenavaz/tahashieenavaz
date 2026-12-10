@@ -29,8 +29,8 @@ A collection of implementations, modular components, and tools for deep learning
 | [**gatv2**](https://github.com/tahashieenavaz/gatv2) | Graph Attention Networks v2 implementation | `pip install gatv2` |
 | [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation | `pip install pqn` |
 | [**thriftynet**](https://github.com/tahashieenavaz/thriftynet) | Implementation of Thrifty Networks | `pip install thriftynet` |
-| [**mirtillo**](https://github.com/tahashieenavaz/mirtillo) | PyTorch smart wrapper for HuggingFace datasets. | `pip install mirtillo` |
-| [**zepa**](https://github.com/tahashieenavaz/zepa) | Easy torchvision transform pipeline builder. | `pip install zepa` |
+| [**mirtillo**](https://github.com/tahashieenavaz/mirtillo) (wip) | PyTorch smart wrapper for HuggingFace datasets. | `pip install mirtillo` |
+| [**zepa**](https://github.com/tahashieenavaz/zepa) (wip) | Easy torchvision transform pipeline builder. | `pip install zepa` |
 | [**minrnn**](https://github.com/tahashieenavaz/minrnn) | Highly parallelized MinLSTM and MinGRU layers implementations. | `pip install minrnn` |
 | [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor Critic (SAC) PyTorch implementation. | `pip install softac` |
 | [**segformer**](https://github.com/tahashieenavaz/segformer) | SegFormer PyTorch implementation. | `pip install segformer` |
