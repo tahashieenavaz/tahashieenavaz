@@ -21,14 +21,16 @@
 
 A collection of implementations, modular components, and tools for deep learning research and development.
 
-| Repository | Description |
-| :--- | :--- |
-| [**baloot**](https://github.com/tahashieenavaz/baloot) | Utilities for deep learning development |
-| [**flamer**](https://github.com/tahashieenavaz/flamer) | Modular and reusable neural network components |
-| [**nonlinear**](https://github.com/tahashieenavaz/nonlinear) | Modular neural network activation functions |
-| [**gatv2**](https://github.com/tahashieenavaz/gatv2) | Graph Attention Networks v2 implementation |
-| [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation |
-| [**thriftynet**](https://github.com/tahashieenavaz/thriftynet) | Implementation of Thrifty Networks |
+| Repository | Description | Installation |
+| :--- | :--- | :--- 
+| [**baloot**](https://github.com/tahashieenavaz/baloot) | Utilities for deep learning development | `pip install baloot` |
+| [**flamer**](https://github.com/tahashieenavaz/flamer) | Modular and reusable neural network components | `pip install flamer` |
+| [**nonlinear**](https://github.com/tahashieenavaz/nonlinear) | Modular neural network activation functions | `pip install nonlinear` |
+| [**gatv2**](https://github.com/tahashieenavaz/gatv2) | Graph Attention Networks v2 implementation | `pip install gatv2` |
+| [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation | `pip install pqn` |
+| [**thriftynet**](https://github.com/tahashieenavaz/thriftynet) | Implementation of Thrifty Networks | `pip install thriftynet` |
+| [**mirtillo**](https://github.com/tahashieenavaz/mirtillo) | PyTorch smart wrapper for HuggingFace datasets. | `pip install mirtillo` |
+| [**zepa**](https://github.com/tahashieenavaz/zepa) | Easy torchvision transform pipeline builder. | `pip install zepa` |
 
 ## Writing
 
