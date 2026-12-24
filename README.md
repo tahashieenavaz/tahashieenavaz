@@ -39,6 +39,11 @@ A collection of implementations, modular components, and tools for deep learning
 | [**siren**](https://github.com/tahashieenavaz/sinusoidal-representation-networks) | SIREN implicit neural representation implementation and experiment results. | `pip install sinusoidal-representation-networks` |
 
 
+## Data Science
+
+| Repository | Description | Installation |
+| :--- | :--- | :--- 
+| [**pandasquery**](https://github.com/tahashieenavaz/pandasquery) | The missing query engine for Pandas. | `pip install pandasquery` |
 
 ## Writing
 
