@@ -35,7 +35,7 @@ A collection of implementations, modular components, and tools for deep learning
 | [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor Critic (SAC) PyTorch implementation. | `pip install softac` |
 | [**segformer**](https://github.com/tahashieenavaz/segformer) | SegFormer PyTorch implementation. | `pip install segformer` |
 | [**maxvit**](https://github.com/tahashieenavaz/maxvit) | Multi-Axis Vision Transformer PyTorch implementation. | `pip install maxvit` |
-| [**maxvit**](https://github.com/tahashieenavaz/multilayer) | Minimal PyTorch MLP helper. | `pip install multilayer` |
+| [**multilayer**](https://github.com/tahashieenavaz/multilayer) | Minimal PyTorch MLP helper. | `pip install multilayer` |
 | [**siren**](https://github.com/tahashieenavaz/sinusoidal-representation-networks) | SIREN implicit neural representation implementation and experiment results. | `pip install sinusoidal-representation-networks` |
 
 
