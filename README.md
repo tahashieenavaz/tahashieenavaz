@@ -17,6 +17,20 @@
 | :--- | :--- |
 | [**aftab**](https://github.com/tahashieenavaz/aftab) | Implementation of the [Aftab research paper](https://arxiv.org/abs/2608.07335) |
 
+### Paper Reconstructions
+| Repository | Description | Installation | Link
+| :--- | :--- | :--- | :--- 
+| [**minrnn**](https://github.com/tahashieenavaz/minrnn) | Highly parallelized MinLSTM and MinGRU layers implementations. | `pip install minrnn` | link | 
+| [**gatv2**](https://github.com/tahashieenavaz/gatv2) | Graph Attention Networks v2 implementation | `pip install gatv2` | link |
+| [**thriftynet**](https://github.com/tahashieenavaz/thriftynet) | Implementation of Thrifty Networks | `pip install thriftynet` |
+| [**siren**](https://github.com/tahashieenavaz/sinusoidal-representation-networks) | SIREN implicit neural representation implementation and experiment results. | `pip install sinusoidal-representation-networks` | link |
+| [**maxvit**](https://github.com/tahashieenavaz/maxvit) | Multi-Axis Vision Transformer PyTorch implementation. | `pip install maxvit` | link |
+| [**segformer**](https://github.com/tahashieenavaz/segformer) | SegFormer PyTorch implementation. | `pip install segformer` | link |
+| [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor Critic (SAC) PyTorch implementation. | `pip install softac` | link |
+| [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation | `pip install pqn` | link |
+
+
+
 ## Deep Learning
 
 A collection of implementations, modular components, and tools for deep learning research and development.
@@ -26,17 +40,9 @@ A collection of implementations, modular components, and tools for deep learning
 | [**baloot**](https://github.com/tahashieenavaz/baloot) | Utilities for deep learning development | `pip install baloot` |
 | [**flamer**](https://github.com/tahashieenavaz/flamer) | Modular and reusable neural network components | `pip install flamer` |
 | [**nonlinear**](https://github.com/tahashieenavaz/nonlinear) | Modular neural network activation functions | `pip install nonlinear` |
-| [**gatv2**](https://github.com/tahashieenavaz/gatv2) | Graph Attention Networks v2 implementation | `pip install gatv2` |
-| [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation | `pip install pqn` |
-| [**thriftynet**](https://github.com/tahashieenavaz/thriftynet) | Implementation of Thrifty Networks | `pip install thriftynet` |
 | [**mirtillo**](https://github.com/tahashieenavaz/mirtillo) (wip) | PyTorch smart wrapper for HuggingFace datasets. | `pip install mirtillo` |
 | [**zepa**](https://github.com/tahashieenavaz/zepa) (wip) | Easy torchvision transform pipeline builder. | `pip install zepa` |
-| [**minrnn**](https://github.com/tahashieenavaz/minrnn) | Highly parallelized MinLSTM and MinGRU layers implementations. | `pip install minrnn` |
-| [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor Critic (SAC) PyTorch implementation. | `pip install softac` |
-| [**segformer**](https://github.com/tahashieenavaz/segformer) | SegFormer PyTorch implementation. | `pip install segformer` |
-| [**maxvit**](https://github.com/tahashieenavaz/maxvit) | Multi-Axis Vision Transformer PyTorch implementation. | `pip install maxvit` |
 | [**multilayer**](https://github.com/tahashieenavaz/multilayer) | Minimal PyTorch MLP helper. | `pip install multilayer` |
-| [**siren**](https://github.com/tahashieenavaz/sinusoidal-representation-networks) | SIREN implicit neural representation implementation and experiment results. | `pip install sinusoidal-representation-networks` |
 
 
 ## Data Science
