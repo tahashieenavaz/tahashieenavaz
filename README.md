@@ -44,6 +44,7 @@ A collection of implementations, modular components, and tools for deep learning
 | Repository | Description | Installation |
 | :--- | :--- | :--- 
 | [**pandasquery**](https://github.com/tahashieenavaz/pandasquery) | The missing query engine for Pandas. | `pip install pandasquery` |
+| [**dropinf**](https://github.com/tahashieenavaz/dropinf) | The missing infinity value manager for Pandas. | `pip install dropinf` |
 
 ## Writing
 
