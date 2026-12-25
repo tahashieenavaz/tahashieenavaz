@@ -29,6 +29,7 @@
 | [**segformer**](https://github.com/tahashieenavaz/segformer) | SegFormer PyTorch implementation. | `pip install segformer` | [PyPI](https://pypi.org/project/segformer/) | [SegFormer](https://arxiv.org/abs/2105.15203) |
 | [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor-Critic (SAC) PyTorch implementation. | `pip install softac` | [PyPI](https://pypi.org/project/softac/) | [Soft Actor-Critic Algorithms and Applications](https://arxiv.org/abs/1812.05905) |
 | [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation. | `pip install pqn` | [PyPI](https://pypi.org/project/pqn/) | [Simplifying Deep Temporal Difference Learning](https://arxiv.org/abs/2407.04811) |
+| [**mixers**](https://github.com/tahashieenavaz/mixers) | MLP Mixers implementation. | `pip install mixers` | [PyPI](https://pypi.org/project/mixers/) | [MLP-Mixer: An all-MLP Architecture for Vision](https://arxiv.org/abs/2105.01601) |
 
 
 ## Deep Learning
