@@ -13,7 +13,7 @@
 
 ## Research
 
-| Repository | Description | Installation | PyPI | Link | Publisher/Status |
+| Repository | Description | Installation | PyPI | Preprint | Publisher/Status |
 |---|---|---|---|---|---|
 | [**aftab**](https://github.com/tahashieenavaz/aftab) | A progressive study of the effects of convolutional neural networks on parallelized deep Q networks. | `pip install aftab` | [PyPI](https://pypi.org/project/aftab/) | [A Progressive Design Study of Visual Encoders and Value Estimation for Replay-Free Parallelized Q-Learning](https://arxiv.org/abs/2608.07335) | [Applied Soft Computing](https://www.sciencedirect.com/journal/applied-soft-computing) (Under Review) |
 
