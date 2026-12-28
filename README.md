@@ -52,6 +52,9 @@ A collection of implementations, modular components, and tools for deep learning
 | :--- | :--- | :--- 
 | [**pandasquery**](https://github.com/tahashieenavaz/pandasquery) | The missing query engine for Pandas. | `pip install pandasquery` |
 | [**dropinf**](https://github.com/tahashieenavaz/dropinf) | The missing infinity value manager for Pandas. | `pip install dropinf` |
+| [**colornoise**](https://github.com/tahashieenavaz/colornoise) | Minimal implementation of colored noise variants in PyTorch. | `pip install colornoise` |
+
+
 
 ## Writing
 
