@@ -45,7 +45,7 @@
 | [**gatv2**](https://github.com/tahashieenavaz/gatv2) | Graph Attention Networks v2 implementation. | `pip install gatv2` | [PyPI](https://pypi.org/project/gatv2/) | [How Attentive Are Graph Attention Networks?](https://arxiv.org/abs/2105.14491) |
 | [**siren**](https://github.com/tahashieenavaz/sinusoidal-representation-networks) | SIREN implicit neural representation implementation and experiments. | `pip install sinusoidal-representation-networks` | [PyPI](https://pypi.org/project/sinusoidal-representation-networks/) | [Implicit Neural Representations with Periodic Activation Functions](https://arxiv.org/abs/2006.09661) |
 
-### Packages
+## Packages
 
 ### Deep Learning
 
