@@ -2,7 +2,7 @@
 <h1 align="center">Taha Shieenavaz</h1>
 
 <p align="center">
-  Deep Learning · Machine Learning Research · Software Engineering
+  Deep Learning / Machine Learning Research · Software Engineering
 </p>
 
 <p align="center">
@@ -67,31 +67,6 @@ Interactive experiments in algorithms, simulations, games, and browser-based int
 | **2048** | Number-based puzzle game | [Play](https://tahashieenavaz.github.io/2048/) | [Code](https://github.com/tahashieenavaz/2048) |
 | **Windows XP** | Retro desktop interface experiment | [View](https://tahashieenavaz.github.io/windows-xp/) | [Code](https://github.com/tahashieenavaz/windows-xp) |
 | **Sierpiński Triangle** | Visualization of recursive fractal geometry | [View](https://tahashieenavaz.github.io/sierpinski/) | [Code](https://github.com/tahashieenavaz/sierpinski) |
-
-
-## Writing
-
-Articles on programming, machine learning, algorithms, and software engineering.
-
-**Machine Learning & Computer Vision**
-
-- [Understanding shattering in machine learning](https://underdash.pro/blog/shattering-simplified/)
-- [Getting started with OpenCV](https://underdash.pro/blog/opencv-hello-world/)
-
-**Programming & Algorithms**
-
-- [PHP's `var_dump` equivalent in Python](https://underdash.pro/blog/var-dump-python/)
-- [Automatic reloading for Python projects](https://underdash.pro/blog/watch-python-project-for-changes/)
-- [Making `for` loops more readable](https://underdash.pro/blog/readable-for-loops/)
-- [The spiral matrix problem](https://underdash.pro/blog/spiral-matrix/)
-- [Practical applications of the tilde (`~`) operator](https://underdash.pro/blog/tilde-operator/)
-- [Searching Google from the command line](https://underdash.pro/blog/google-from-command-line/)
-
-**Other Topics**
-
-- [Leadership theory](https://underdash.pro/blog/leadership-theory/)
-
-<br>
 
 ---
 
