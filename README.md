@@ -13,26 +13,41 @@
 
 ## Research
 
+### Authored
+
 | Repository | Description | Installation | PyPI | Preprint | Publisher/Status |
 |---|---|---|---|---|---|
 | [**aftab**](https://github.com/tahashieenavaz/aftab) | A progressive study of the effects of convolutional neural networks on parallelized deep Q networks. | `pip install aftab` | [PyPI](https://pypi.org/project/aftab/) | [A Progressive Design Study of Visual Encoders and Value Estimation for Replay-Free Parallelized Q-Learning](https://arxiv.org/abs/2608.07335) | [Applied Soft Computing](https://www.sciencedirect.com/journal/applied-soft-computing) (Under Review) |
 
-### Paper Reconstructions
+### Computer Vision
 
+| Repository | Description | Installation | PyPI | Original Paper |
+|---|---|---|---|---|
+| [**thriftynet**](https://github.com/tahashieenavaz/thriftynet) | Implementation of Thrifty Networks. | `pip install thriftynet` | [PyPI](https://pypi.org/project/thriftynet/) | [ThriftyNets](https://doi.org/10.3390/iot2020012) |
+| [**maxvit**](https://github.com/tahashieenavaz/maxvit) | Multi-Axis Vision Transformer PyTorch implementation. | `pip install maxvit` | [PyPI](https://pypi.org/project/maxvit/) | [MaxViT](https://arxiv.org/abs/2204.01697) |
+| [**mixers**](https://github.com/tahashieenavaz/mixers) | MLP Mixers implementation. | `pip install mixers` | [PyPI](https://pypi.org/project/mixers/) | [MLP-Mixer: An all-MLP Architecture for Vision](https://arxiv.org/abs/2105.01601) |
+| [**segformer**](https://github.com/tahashieenavaz/segformer) | SegFormer PyTorch implementation. | `pip install segformer` | [PyPI](https://pypi.org/project/segformer/) | [SegFormer](https://arxiv.org/abs/2105.15203) |
+
+
+
+
+### Deep Reinforcement Learning
+
+| Repository | Description | Installation | PyPI | Original Paper |
+|---|---|---|---|---|
+| [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor-Critic (SAC) PyTorch implementation. | `pip install softac` | [PyPI](https://pypi.org/project/softac/) | [Soft Actor-Critic Algorithms and Applications](https://arxiv.org/abs/1812.05905) |
+| [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation. | `pip install pqn` | [PyPI](https://pypi.org/project/pqn/) | [Simplifying Deep Temporal Difference Learning](https://arxiv.org/abs/2407.04811) |
+
+### Other
 | Repository | Description | Installation | PyPI | Original Paper |
 |---|---|---|---|---|
 | [**minrnn**](https://github.com/tahashieenavaz/minrnn) | Highly parallelized MinLSTM and MinGRU implementations. | `pip install minrnn` | [PyPI](https://pypi.org/project/minrnn/) | [Were RNNs All We Needed?](https://arxiv.org/abs/2410.01201) |
 | [**gatv2**](https://github.com/tahashieenavaz/gatv2) | Graph Attention Networks v2 implementation. | `pip install gatv2` | [PyPI](https://pypi.org/project/gatv2/) | [How Attentive Are Graph Attention Networks?](https://arxiv.org/abs/2105.14491) |
-| [**thriftynet**](https://github.com/tahashieenavaz/thriftynet) | Implementation of Thrifty Networks. | `pip install thriftynet` | [PyPI](https://pypi.org/project/thriftynet/) | [ThriftyNets](https://doi.org/10.3390/iot2020012) |
 | [**siren**](https://github.com/tahashieenavaz/sinusoidal-representation-networks) | SIREN implicit neural representation implementation and experiments. | `pip install sinusoidal-representation-networks` | [PyPI](https://pypi.org/project/sinusoidal-representation-networks/) | [Implicit Neural Representations with Periodic Activation Functions](https://arxiv.org/abs/2006.09661) |
-| [**maxvit**](https://github.com/tahashieenavaz/maxvit) | Multi-Axis Vision Transformer PyTorch implementation. | `pip install maxvit` | [PyPI](https://pypi.org/project/maxvit/) | [MaxViT](https://arxiv.org/abs/2204.01697) |
-| [**segformer**](https://github.com/tahashieenavaz/segformer) | SegFormer PyTorch implementation. | `pip install segformer` | [PyPI](https://pypi.org/project/segformer/) | [SegFormer](https://arxiv.org/abs/2105.15203) |
-| [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor-Critic (SAC) PyTorch implementation. | `pip install softac` | [PyPI](https://pypi.org/project/softac/) | [Soft Actor-Critic Algorithms and Applications](https://arxiv.org/abs/1812.05905) |
-| [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation. | `pip install pqn` | [PyPI](https://pypi.org/project/pqn/) | [Simplifying Deep Temporal Difference Learning](https://arxiv.org/abs/2407.04811) |
-| [**mixers**](https://github.com/tahashieenavaz/mixers) | MLP Mixers implementation. | `pip install mixers` | [PyPI](https://pypi.org/project/mixers/) | [MLP-Mixer: An all-MLP Architecture for Vision](https://arxiv.org/abs/2105.01601) |
 
+### Packages
 
-## Deep Learning
+### Deep Learning
 
 A collection of implementations, modular components, and tools for deep learning research and development.
 
@@ -46,7 +61,7 @@ A collection of implementations, modular components, and tools for deep learning
 | [**multilayer**](https://github.com/tahashieenavaz/multilayer) | Minimal PyTorch MLP helper. | `pip install multilayer` |
 
 
-## Data Science
+### Data Science
 
 | Repository | Description | Installation |
 | :--- | :--- | :--- 
