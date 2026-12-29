@@ -55,6 +55,19 @@ A collection of implementations, modular components, and tools for deep learning
 | [**colornoise**](https://github.com/tahashieenavaz/colornoise) | Minimal implementation of colored noise variants in PyTorch. | `pip install colornoise` |
 
 
+## Creative Coding
+
+Interactive experiments in algorithms, simulations, games, and browser-based interfaces.
+
+| Project | Description | Demo | Source |
+| :--- | :--- | :---: | :---: |
+| **Pacman** | Browser-based arcade game | [Play](https://tahashieenavaz.github.io/pacman) | [Code](https://github.com/tahashieenavaz/pacman) |
+| **Falling Sand** | Interactive particle simulation | [View](https://tahashieenavaz.github.io/falling-sand/) | [Code](https://github.com/tahashieenavaz/falling-sand) |
+| **Spy** | Interactive web project | [View](https://tahashieenavaz.github.io/spy/) | [Code](https://github.com/tahashieenavaz/spy) |
+| **2048** | Number-based puzzle game | [Play](https://tahashieenavaz.github.io/2048/) | [Code](https://github.com/tahashieenavaz/2048) |
+| **Windows XP** | Retro desktop interface experiment | [View](https://tahashieenavaz.github.io/windows-xp/) | [Code](https://github.com/tahashieenavaz/windows-xp) |
+| **Sierpiński Triangle** | Visualization of recursive fractal geometry | [View](https://tahashieenavaz.github.io/sierpinski/) | [Code](https://github.com/tahashieenavaz/sierpinski) |
+
 
 ## Writing
 
@@ -77,19 +90,6 @@ Articles on programming, machine learning, algorithms, and software engineering.
 **Other Topics**
 
 - [Leadership theory](https://underdash.pro/blog/leadership-theory/)
-
-## Creative Coding
-
-Interactive experiments in algorithms, simulations, games, and browser-based interfaces.
-
-| Project | Description | Demo | Source |
-| :--- | :--- | :---: | :---: |
-| **Pacman** | Browser-based arcade game | [Play](https://tahashieenavaz.github.io/pacman) | [Code](https://github.com/tahashieenavaz/pacman) |
-| **Falling Sand** | Interactive particle simulation | [View](https://tahashieenavaz.github.io/falling-sand/) | [Code](https://github.com/tahashieenavaz/falling-sand) |
-| **Spy** | Interactive web project | [View](https://tahashieenavaz.github.io/spy/) | [Code](https://github.com/tahashieenavaz/spy) |
-| **2048** | Number-based puzzle game | [Play](https://tahashieenavaz.github.io/2048/) | [Code](https://github.com/tahashieenavaz/2048) |
-| **Windows XP** | Retro desktop interface experiment | [View](https://tahashieenavaz.github.io/windows-xp/) | [Code](https://github.com/tahashieenavaz/windows-xp) |
-| **Sierpiński Triangle** | Visualization of recursive fractal geometry | [View](https://tahashieenavaz.github.io/sierpinski/) | [Code](https://github.com/tahashieenavaz/sierpinski) |
 
 <br>
 
