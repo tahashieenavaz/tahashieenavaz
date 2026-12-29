@@ -37,8 +37,10 @@
 |---|---|---|---|---|
 | [**softac**](https://github.com/tahashieenavaz/softac) | Soft Actor-Critic (SAC) PyTorch implementation. | `pip install softac` | [PyPI](https://pypi.org/project/softac/) | [Soft Actor-Critic Algorithms and Applications](https://arxiv.org/abs/1812.05905) |
 | [**pqn**](https://github.com/tahashieenavaz/pqn) | Parallelized Q-learning implementation. | `pip install pqn` | [PyPI](https://pypi.org/project/pqn/) | [Simplifying Deep Temporal Difference Learning](https://arxiv.org/abs/2407.04811) |
+| [**rainbowdqn**](https://github.com/tahashieenavaz/rainbowdqn) | Rainbow DQN agent implementation. | `pip install rainbowdqn` | [PyPI](https://pypi.org/project/rainbowdqn/) | [Rainbow: Combining Improvements in Deep Reinforcement Learning](https://arxiv.org/abs/1710.02298) |
 
 ### Other
+
 | Repository | Description | Installation | PyPI | Original Paper |
 |---|---|---|---|---|
 | [**minrnn**](https://github.com/tahashieenavaz/minrnn) | Highly parallelized MinLSTM and MinGRU implementations. | `pip install minrnn` | [PyPI](https://pypi.org/project/minrnn/) | [Were RNNs All We Needed?](https://arxiv.org/abs/2410.01201) |
